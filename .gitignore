@@ -1,0 +1,50 @@
+# Python caches and local packaging output
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Local environments and editor state
+.venv/
+venv/
+env/
+.env
+.env.*
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Isaac Sim / Isaac Lab runtime output
+*.log
+kit_*.log
+omni.*
+
+# Training and evaluation artifacts. Airframe USD examples are intentionally
+# tracked under artifacts/airframes/ so a fresh clone can run smoke tests.
+artifacts/checkpoints/
+artifacts/benchmarks/
+artifacts/videos/
+artifacts/runs/
+artifacts/wandb/
+artifacts/tensorboard/
+artifacts/**/benchmark_videos/
+
+# Large model/data outputs
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npz
+*.npy
+*.h5
+*.mp4
+*.mov
+*.avi

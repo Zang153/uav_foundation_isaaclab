@@ -1,0 +1,4107 @@
+{
+  "prefix": "teacher_uav_random",
+  "seed": 0,
+  "count": 100,
+  "samples": [
+    {
+      "variant_id": "teacher_uav_random_0000",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0000.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0000",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.40636756887994074,
+      "mass_kg": 3.28251524988042,
+      "inertia_diag_kgm2": [
+        0.017522796936143524,
+        0.017522796936143524,
+        0.03210176398701494
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.21972225687341354,
+      "mass_size_scale": 0.8561853155275749,
+      "rotor_radius_m": 0.058900783468612036,
+      "body_radius_m": 0.06284764512262629,
+      "body_height_m": 0.06246658314547347,
+      "arm_radius_m": 0.009257449974701983,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.152840410291059,
+      "torque_to_inertia_ratio": 592.8524668167328,
+      "thrust_curve_coeffs": [
+        1.0775335517013063,
+        4.366846499000031,
+        27.987516198136564
+      ],
+      "torque_to_thrust_ratio_m": 0.031252191775476404,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.09356790196367347,
+      "motor_tau_down_s": 0.16626545107069537
+    },
+    {
+      "variant_id": "teacher_uav_random_0001",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0001.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0001",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.48679678638308826,
+      "mass_kg": 2.5082048515046016,
+      "inertia_diag_kgm2": [
+        0.005363507638959554,
+        0.005363507638959554,
+        0.009825945994573903
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.18281279998035052,
+      "mass_size_scale": 0.9407783391683253,
+      "rotor_radius_m": 0.03898761483898556,
+      "body_radius_m": 0.10238202370822823,
+      "body_height_m": 0.061589885634659794,
+      "arm_radius_m": 0.011506962289361853,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.6642914883636606,
+      "torque_to_inertia_ratio": 1086.512502509916,
+      "thrust_curve_coeffs": [
+        0.7264936537694959,
+        2.9442111231711157,
+        18.869716743960332
+      ],
+      "torque_to_thrust_ratio_m": 0.01895664061936997,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.08108822237820901,
+      "motor_tau_down_s": 0.27268633775135825
+    },
+    {
+      "variant_id": "teacher_uav_random_0002",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0002.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0002",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.49394093728079086,
+      "mass_kg": 0.8590959488715018,
+      "inertia_diag_kgm2": [
+        0.002379468424677357,
+        0.002379468424677357,
+        0.004359186154008919
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.14750613235555987,
+      "mass_size_scale": 0.8157868927288572,
+      "rotor_radius_m": 0.0837107631627582,
+      "body_radius_m": 0.043022489915594916,
+      "body_height_m": 0.03699779044610966,
+      "arm_radius_m": 0.009742836884782606,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 1.8524542282392802,
+      "torque_to_inertia_ratio": 342.1710800546729,
+      "thrust_curve_coeffs": [
+        0.12579632810801403,
+        0.5098061718061622,
+        3.2673941011213117
+      ],
+      "torque_to_thrust_ratio_m": 0.041226252215586005,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.06840895126849125,
+      "motor_tau_down_s": 0.033791259044285114
+    },
+    {
+      "variant_id": "teacher_uav_random_0003",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0003.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0003",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.46350214812413437,
+      "mass_kg": 0.6037004811675027,
+      "inertia_diag_kgm2": [
+        0.0031792823441766827,
+        0.0031792823441766827,
+        0.005824445254531683
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.11177313570300415,
+      "mass_size_scale": 0.9571411347524634,
+      "rotor_radius_m": 0.05057730539899885,
+      "body_radius_m": 0.015677435279201728,
+      "body_height_m": 0.0314179269268324,
+      "arm_radius_m": 0.007582611140345351,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.386957420018815,
+      "torque_to_inertia_ratio": 322.9366171890731,
+      "thrust_curve_coeffs": [
+        0.20934555726456508,
+        0.8484004162827112,
+        5.437475395266468
+      ],
+      "torque_to_thrust_ratio_m": 0.019634196323632554,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.09093298624760582,
+      "motor_tau_down_s": 0.08158811470564545
+    },
+    {
+      "variant_id": "teacher_uav_random_0004",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0004.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0004",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5128933726582672,
+      "mass_kg": 0.23226692794459713,
+      "inertia_diag_kgm2": [
+        0.001957698725530199,
+        0.001957698725530199,
+        0.0035865040651713253
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.08280928297141084,
+      "mass_size_scale": 0.9396288508756961,
+      "rotor_radius_m": 0.013043761855311324,
+      "body_radius_m": 0.02408702893106591,
+      "body_height_m": 0.026602632072702245,
+      "arm_radius_m": 0.005810308062738207,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.8863908760155015,
+      "torque_to_inertia_ratio": 166.50710128008026,
+      "thrust_curve_coeffs": [
+        0.08971279510841113,
+        0.363572906491982,
+        2.3301718097895208
+      ],
+      "torque_to_thrust_ratio_m": 0.02980702607407481,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.07945929869068227,
+      "motor_tau_down_s": 0.17780904605867442
+    },
+    {
+      "variant_id": "teacher_uav_random_0005",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0005.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0005",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.387345905651111,
+      "mass_kg": 1.153192665069414,
+      "inertia_diag_kgm2": [
+        0.0063981844158093595,
+        0.0063981844158093595,
+        0.011721473849762748
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.15968548672609698,
+      "mass_size_scale": 0.831268683281464,
+      "rotor_radius_m": 0.06189056605319212,
+      "body_radius_m": 0.05493284266902883,
+      "body_height_m": 0.038340169940919516,
+      "arm_radius_m": 0.009087563870920624,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.873434910908303,
+      "torque_to_inertia_ratio": 486.4853293282861,
+      "thrust_curve_coeffs": [
+        0.444238147053625,
+        1.8003335433225858,
+        11.538501345840208
+      ],
+      "torque_to_thrust_ratio_m": 0.030904295637419987,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.05032306516819306,
+      "motor_tau_down_s": 0.08113565870967615
+    },
+    {
+      "variant_id": "teacher_uav_random_0006",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0006.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0006",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.49105667997088126,
+      "mass_kg": 1.532557047548425,
+      "inertia_diag_kgm2": [
+        0.003112747482112412,
+        0.003112747482112412,
+        0.005702553387229939
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.1667986327866169,
+      "mass_size_scale": 0.8749555132685158,
+      "rotor_radius_m": 0.07303611310603969,
+      "body_radius_m": 0.06755042644634073,
+      "body_height_m": 0.05441114562603096,
+      "arm_radius_m": 0.01078172359894125,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.7983078614637007,
+      "torque_to_inertia_ratio": 1081.8808207751397,
+      "thrust_curve_coeffs": [
+        0.4601353714084176,
+        1.8647591367604293,
+        11.951410831055478
+      ],
+      "torque_to_thrust_ratio_m": 0.04653870979190796,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.06784199474636382,
+      "motor_tau_down_s": 0.13564993356334873
+    },
+    {
+      "variant_id": "teacher_uav_random_0007",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0007.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0007",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5333882435894912,
+      "mass_kg": 0.2980118648355421,
+      "inertia_diag_kgm2": [
+        0.0005823060978292824,
+        0.0005823060978292824,
+        0.0010667847712232455
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.0924668433031279,
+      "mass_size_scale": 0.9143898475339669,
+      "rotor_radius_m": 0.0487179797958861,
+      "body_radius_m": 0.022614916420343648,
+      "body_height_m": 0.028797568641696553,
+      "arm_radius_m": 0.006448933940165151,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.340700479777574,
+      "torque_to_inertia_ratio": 712.4462124649028,
+      "thrust_curve_coeffs": [
+        0.10225208727915032,
+        0.4143900379207672,
+        2.6558634248558257
+      ],
+      "torque_to_thrust_ratio_m": 0.025275339798401988,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.07621717650356724,
+      "motor_tau_down_s": 0.29898961662546464
+    },
+    {
+      "variant_id": "teacher_uav_random_0008",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0008.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0008",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5131826193067319,
+      "mass_kg": 2.8191579844684598,
+      "inertia_diag_kgm2": [
+        0.021114524840052013,
+        0.021114524840052013,
+        0.03868180950697529
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.21237442646277718,
+      "mass_size_scale": 0.8419969036459799,
+      "rotor_radius_m": 0.0661389302117341,
+      "body_radius_m": 0.09756475186568457,
+      "body_height_m": 0.04273407364310853,
+      "arm_radius_m": 0.01258521694304972,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 1.7883054586882658,
+      "torque_to_inertia_ratio": 175.87578012188087,
+      "thrust_curve_coeffs": [
+        0.3985106425018592,
+        1.61501681434964,
+        10.350789582877239
+      ],
+      "torque_to_thrust_ratio_m": 0.014920724159052285,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.08562080801974031,
+      "motor_tau_down_s": 0.11978476028930699
+    },
+    {
+      "variant_id": "teacher_uav_random_0009",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0009.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0009",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.4712676835508438,
+      "mass_kg": 0.07207913274755048,
+      "inertia_diag_kgm2": [
+        4.720844234664796e-05,
+        4.720844234664796e-05,
+        8.648586637905907e-05
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.06190555916999722,
+      "mass_size_scale": 0.8509677643236108,
+      "rotor_radius_m": 0.025981651928972414,
+      "body_radius_m": 0.012177494286438884,
+      "body_height_m": 0.022732018364946042,
+      "arm_radius_m": 0.004483357428857514,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 2.0122547111930635,
+      "torque_to_inertia_ratio": 659.6696431824398,
+      "thrust_curve_coeffs": [
+        0.011464927507094852,
+        0.046463127265594935,
+        0.2977864065658584
+      ],
+      "torque_to_thrust_ratio_m": 0.03562651096530155,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.031868775626354366,
+      "motor_tau_down_s": 0.20144997567609374
+    },
+    {
+      "variant_id": "teacher_uav_random_0010",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0010.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0010",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.35455651513373165,
+      "mass_kg": 1.330890254918823,
+      "inertia_diag_kgm2": [
+        0.012971659321787395,
+        0.012971659321787395,
+        0.02376407987751451
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.17993518752667975,
+      "mass_size_scale": 0.7738157344347952,
+      "rotor_radius_m": 0.02408172091478321,
+      "body_radius_m": 0.02702589861364169,
+      "body_height_m": 0.05991583185747429,
+      "arm_radius_m": 0.007219975618991916,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 2.869232932629894,
+      "torque_to_inertia_ratio": 183.7183907323408,
+      "thrust_curve_coeffs": [
+        0.30184699705521917,
+        1.2232746722764147,
+        7.84007858140793
+      ],
+      "torque_to_thrust_ratio_m": 0.014475942944899092,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.08605226132479267,
+      "motor_tau_down_s": 0.28298167283403686
+    },
+    {
+      "variant_id": "teacher_uav_random_0011",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0011.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0011",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5476470297445002,
+      "mass_kg": 0.6901251203450387,
+      "inertia_diag_kgm2": [
+        0.0018051388608203121,
+        0.0018051388608203121,
+        0.003307014393022812
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.10128607619629355,
+      "mass_size_scale": 1.1044153657724043,
+      "rotor_radius_m": 0.025011459398103432,
+      "body_radius_m": 0.023475763032502102,
+      "body_height_m": 0.031105210039995,
+      "arm_radius_m": 0.006381829298718706,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 1.8552507678095942,
+      "torque_to_inertia_ratio": 249.1687657744379,
+      "thrust_curve_coeffs": [
+        0.10120669981402235,
+        0.4101534676673537,
+        2.628710860958949
+      ],
+      "torque_to_thrust_ratio_m": 0.02766364273444493,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.03275650949592847,
+      "motor_tau_down_s": 0.05724873512102099
+    },
+    {
+      "variant_id": "teacher_uav_random_0012",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0012.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0012",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.4001374678570223,
+      "mass_kg": 0.1739484519036315,
+      "inertia_diag_kgm2": [
+        0.001227668037128322,
+        0.001227668037128322,
+        0.002249087844019086
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.07928327666653016,
+      "mass_size_scale": 0.8912471910178071,
+      "rotor_radius_m": 0.043082445398596764,
+      "body_radius_m": 0.012711724182851542,
+      "body_height_m": 0.02631589619629734,
+      "arm_radius_m": 0.005564888068160177,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 2.7549435545906062,
+      "torque_to_inertia_ratio": 107.33909483873846,
+      "thrust_curve_coeffs": [
+        0.03788018406948301,
+        0.1535144301763259,
+        0.9838879388573614
+      ],
+      "torque_to_thrust_ratio_m": 0.035429080293472026,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.08917972155911315,
+      "motor_tau_down_s": 0.12242438609121768
+    },
+    {
+      "variant_id": "teacher_uav_random_0013",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0013.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0013",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.4001865329644274,
+      "mass_kg": 1.4426923832147103,
+      "inertia_diag_kgm2": [
+        0.004465784604147707,
+        0.004465784604147707,
+        0.0081813173947986
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.1844569582322925,
+      "mass_size_scale": 0.7754178229113181,
+      "rotor_radius_m": 0.03399898814750675,
+      "body_radius_m": 0.06552352728399412,
+      "body_height_m": 0.04312289575744624,
+      "arm_radius_m": 0.009933699900527018,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.0480991179467765,
+      "torque_to_inertia_ratio": 629.9761508726544,
+      "thrust_curve_coeffs": [
+        0.34760149189020983,
+        1.408700782923482,
+        9.028491381464136
+      ],
+      "torque_to_thrust_ratio_m": 0.019015070045009307,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.0550006177813184,
+      "motor_tau_down_s": 0.25616851707962435
+    },
+    {
+      "variant_id": "teacher_uav_random_0014",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0014.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0014",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.47674957044985056,
+      "mass_kg": 1.2523233774747358,
+      "inertia_diag_kgm2": [
+        0.0022528756353247213,
+        0.0022528756353247213,
+        0.004127268163914889
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.1507384199169805,
+      "mass_size_scale": 0.9051511608544254,
+      "rotor_radius_m": 0.021374708742845208,
+      "body_radius_m": 0.045894220223852145,
+      "body_height_m": 0.03130367840926116,
+      "arm_radius_m": 0.010338348707384207,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 1.5435271159026005,
+      "torque_to_inertia_ratio": 448.5816513579886,
+      "thrust_curve_coeffs": [
+        0.15279514631617347,
+        0.6192224350708083,
+        3.968652879317453
+      ],
+      "torque_to_thrust_ratio_m": 0.017954506168538,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.05514408380776224,
+      "motor_tau_down_s": 0.2856645756276306
+    },
+    {
+      "variant_id": "teacher_uav_random_0015",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0015.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0015",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.4257296140646189,
+      "mass_kg": 1.5806868609537248,
+      "inertia_diag_kgm2": [
+        0.014648103749817355,
+        0.014648103749817355,
+        0.026835326069665395
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.17552191829273026,
+      "mass_size_scale": 0.840085521299463,
+      "rotor_radius_m": 0.04781151783653001,
+      "body_radius_m": 0.05902667439573632,
+      "body_height_m": 0.048645884771870755,
+      "arm_radius_m": 0.006009582072953345,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.0046677260550965,
+      "torque_to_inertia_ratio": 263.07906784382396,
+      "thrust_curve_coeffs": [
+        0.5003698563272043,
+        2.0278146809049864,
+        12.99644863670923
+      ],
+      "torque_to_thrust_ratio_m": 0.020048076079812575,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.0467591172130171,
+      "motor_tau_down_s": 0.20209783830491107
+    },
+    {
+      "variant_id": "teacher_uav_random_0016",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0016.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0016",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.44745312021380645,
+      "mass_kg": 3.58697480741332,
+      "inertia_diag_kgm2": [
+        0.017935992366446343,
+        0.017935992366446343,
+        0.0328587380153297
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.23002787993212256,
+      "mass_size_scale": 0.8423680265335711,
+      "rotor_radius_m": 0.07139516608984282,
+      "body_radius_m": 0.06474029661874255,
+      "body_height_m": 0.05878641038684053,
+      "arm_radius_m": 0.007326492413736465,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.4885299731856714,
+      "torque_to_inertia_ratio": 556.6085400738426,
+      "thrust_curve_coeffs": [
+        0.9891213879994614,
+        4.00854457241887,
+        25.691126577775485
+      ],
+      "torque_to_thrust_ratio_m": 0.016665211555125025,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.04103806004856176,
+      "motor_tau_down_s": 0.17244474514525596
+    },
+    {
+      "variant_id": "teacher_uav_random_0017",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0017.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0017",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5498840718910661,
+      "mass_kg": 1.2563625252800148,
+      "inertia_diag_kgm2": [
+        0.0026418451632894816,
+        0.0026418451632894816,
+        0.0048398603391463305
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.1431481774754467,
+      "mass_size_scale": 0.954169236366288,
+      "rotor_radius_m": 0.08154353108585298,
+      "body_radius_m": 0.030705876855424665,
+      "body_height_m": 0.032386537381436306,
+      "arm_radius_m": 0.007877080667655434,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.144196685405388,
+      "torque_to_inertia_ratio": 978.4931945380204,
+      "thrust_curve_coeffs": [
+        0.4115609304650459,
+        1.6679048234636071,
+        10.689753641289482
+      ],
+      "torque_to_thrust_ratio_m": 0.0443757349166122,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.08686904526546313,
+      "motor_tau_down_s": 0.08076034939372356
+    },
+    {
+      "variant_id": "teacher_uav_random_0018",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0018.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0018",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.36955686836013185,
+      "mass_kg": 1.6520779232331262,
+      "inertia_diag_kgm2": [
+        0.0020175443210597895,
+        0.0020175443210597895,
+        0.0036961411961815346
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.17134135498908287,
+      "mass_size_scale": 0.8733484509066627,
+      "rotor_radius_m": 0.04846273594478231,
+      "body_radius_m": 0.07751640118559995,
+      "body_height_m": 0.03716597623770658,
+      "arm_radius_m": 0.007279844372134398,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 1.7921346756150527,
+      "torque_to_inertia_ratio": 872.0960062408031,
+      "thrust_curve_coeffs": [
+        0.2340345512036074,
+        0.9484558127725143,
+        6.078739527314751
+      ],
+      "torque_to_thrust_ratio_m": 0.005106090412370925,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.08759119873719912,
+      "motor_tau_down_s": 0.17265341375214405
+    },
+    {
+      "variant_id": "teacher_uav_random_0019",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0019.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0019",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.44059563696358284,
+      "mass_kg": 0.08663785060608828,
+      "inertia_diag_kgm2": [
+        8.568639954734858e-05,
+        8.568639954734858e-05,
+        0.00015697748397074262
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.07789971674138933,
+      "mass_size_scale": 0.7190177085453572,
+      "rotor_radius_m": 0.04056838025509758,
+      "body_radius_m": 0.013492682215030614,
+      "body_height_m": 0.026453979328775485,
+      "arm_radius_m": 0.0059451991766891555,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.7724289871365375,
+      "torque_to_inertia_ratio": 1030.5682071329124,
+      "thrust_curve_coeffs": [
+        0.02583494553011095,
+        0.10469951609571282,
+        0.6710287167952502
+      ],
+      "torque_to_thrust_ratio_m": 0.022851327979890704,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.03569417917377639,
+      "motor_tau_down_s": 0.10417273772320076
+    },
+    {
+      "variant_id": "teacher_uav_random_0020",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0020.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0020",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5393005108339992,
+      "mass_kg": 2.810695775451591,
+      "inertia_diag_kgm2": [
+        0.13015810384504578,
+        0.13015810384504578,
+        0.23844964624412388
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.18201203558155368,
+      "mass_size_scale": 0.981470872968652,
+      "rotor_radius_m": 0.06619788987550415,
+      "body_radius_m": 0.049890777500109125,
+      "body_height_m": 0.057686073760821105,
+      "arm_radius_m": 0.007876716712240817,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.514759662730326,
+      "torque_to_inertia_ratio": 61.54621995289041,
+      "thrust_curve_coeffs": [
+        1.0030608607682079,
+        4.065036119955369,
+        26.05318604153214
+      ],
+      "torque_to_thrust_ratio_m": 0.006829847315386741,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.07766977390778704,
+      "motor_tau_down_s": 0.18075604874620269
+    },
+    {
+      "variant_id": "teacher_uav_random_0021",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0021.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0021",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.45758575674636415,
+      "mass_kg": 4.262702411281155,
+      "inertia_diag_kgm2": [
+        0.016568784433533358,
+        0.016568784433533358,
+        0.030354013082233112
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.2072555218139384,
+      "mass_size_scale": 0.990288654579157,
+      "rotor_radius_m": 0.02760638995176033,
+      "body_radius_m": 0.0896838776046251,
+      "body_height_m": 0.05899707015680028,
+      "arm_radius_m": 0.011650760264022824,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.6844791209178585,
+      "torque_to_inertia_ratio": 866.3348769188405,
+      "thrust_curve_coeffs": [
+        1.5784292847409613,
+        6.3967923644765285,
+        40.99762379050866
+      ],
+      "torque_to_thrust_ratio_m": 0.045621956777869885,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.0748098839855257,
+      "motor_tau_down_s": 0.13056130100250912
+    },
+    {
+      "variant_id": "teacher_uav_random_0022",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0022.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0022",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.4079061707271734,
+      "mass_kg": 0.18561498505052426,
+      "inertia_diag_kgm2": [
+        0.00022680992129372598,
+        0.00022680992129372598,
+        0.000415515775810106
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.07530190071380263,
+      "mass_size_scale": 0.9588955764169476,
+      "rotor_radius_m": 0.020442214574516192,
+      "body_radius_m": 0.03005053758135529,
+      "body_height_m": 0.025433000977510285,
+      "arm_radius_m": 0.005753456402795926,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.554939266433002,
+      "torque_to_inertia_ratio": 759.8242056472,
+      "thrust_curve_coeffs": [
+        0.05215837204211354,
+        0.21137866564435492,
+        1.354745084357002
+      ],
+      "torque_to_thrust_ratio_m": 0.006854132727779418,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.041470238197290316,
+      "motor_tau_down_s": 0.29511679893383247
+    },
+    {
+      "variant_id": "teacher_uav_random_0023",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0023.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0023",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.41570414200309735,
+      "mass_kg": 0.5913577306510398,
+      "inertia_diag_kgm2": [
+        0.003291548170255119,
+        0.003291548170255119,
+        0.006030116247907378
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.11653370297441355,
+      "mass_size_scale": 0.9117409365408544,
+      "rotor_radius_m": 0.03112421454220165,
+      "body_radius_m": 0.03978519340106393,
+      "body_height_m": 0.028504852676681534,
+      "arm_radius_m": 0.006104106307537319,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.419695038003797,
+      "torque_to_inertia_ratio": 248.32074488820453,
+      "thrust_curve_coeffs": [
+        0.15985140741548717,
+        0.6478188616311849,
+        4.151929976818049
+      ],
+      "torque_to_thrust_ratio_m": 0.02853726042650442,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.03496040188660432,
+      "motor_tau_down_s": 0.13885566954017525
+    },
+    {
+      "variant_id": "teacher_uav_random_0024",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0024.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0024",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5288799556429149,
+      "mass_kg": 0.654046563752363,
+      "inertia_diag_kgm2": [
+        0.0005435044534869909,
+        0.0005435044534869909,
+        0.0009957001587881673
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.11040580496180764,
+      "mass_size_scale": 0.995215710002376,
+      "rotor_radius_m": 0.059343999478697146,
+      "body_radius_m": 0.03069086634114631,
+      "body_height_m": 0.029308694638781725,
+      "arm_radius_m": 0.006828056180620869,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 1.8479011838354538,
+      "torque_to_inertia_ratio": 851.5305377347174,
+      "thrust_curve_coeffs": [
+        0.09553581647570042,
+        0.38717146676994385,
+        2.48141712793464
+      ],
+      "torque_to_thrust_ratio_m": 0.024194089559481272,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.051133218135354916,
+      "motor_tau_down_s": 0.22838276762902612
+    },
+    {
+      "variant_id": "teacher_uav_random_0025",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0025.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0025",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.42876159035634187,
+      "mass_kg": 4.053490153315301,
+      "inertia_diag_kgm2": [
+        0.08807654093899431,
+        0.08807654093899431,
+        0.16135622300023758
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.23443265500946722,
+      "mass_size_scale": 0.8609233959078639,
+      "rotor_radius_m": 0.051367797226871424,
+      "body_radius_m": 0.10803659559158638,
+      "body_height_m": 0.05826688309276416,
+      "arm_radius_m": 0.007623320541146559,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.6935971638240357,
+      "torque_to_inertia_ratio": 138.21670017932894,
+      "thrust_curve_coeffs": [
+        1.1834705575898152,
+        4.796170154442936,
+        30.73909053529336
+      ],
+      "torque_to_thrust_ratio_m": 0.03874413073023887,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.034280930958217624,
+      "motor_tau_down_s": 0.03211977143943799
+    },
+    {
+      "variant_id": "teacher_uav_random_0026",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0026.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0026",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.3627715897887657,
+      "mass_kg": 1.0551219939737047,
+      "inertia_diag_kgm2": [
+        0.0052063008895009925,
+        0.0052063008895009925,
+        0.009537943229565818
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.15879801894847861,
+      "mass_size_scale": 0.8115128240064678,
+      "rotor_radius_m": 0.06724836510147161,
+      "body_radius_m": 0.04309508525456145,
+      "body_height_m": 0.03593593803657326,
+      "arm_radius_m": 0.011056819468053505,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.069904999587941,
+      "torque_to_inertia_ratio": 342.66318111765725,
+      "thrust_curve_coeffs": [
+        0.25603917531098763,
+        1.0376324473129501,
+        6.65028068505118
+      ],
+      "torque_to_thrust_ratio_m": 0.039969506952882934,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.06018547172424309,
+      "motor_tau_down_s": 0.12680050314257552
+    },
+    {
+      "variant_id": "teacher_uav_random_0027",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0027.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0027",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.3931788736930714,
+      "mass_kg": 3.468525608864362,
+      "inertia_diag_kgm2": [
+        0.019829574147665414,
+        0.019829574147665414,
+        0.03632777983852304
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.2089570442839342,
+      "mass_size_scale": 0.9169891435460025,
+      "rotor_radius_m": 0.083702955184216,
+      "body_radius_m": 0.06357652891479147,
+      "body_height_m": 0.05818601005222043,
+      "arm_radius_m": 0.007262597009047999,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.9570145241667802,
+      "torque_to_inertia_ratio": 501.62617785868355,
+      "thrust_curve_coeffs": [
+        1.0849041169646407,
+        4.3967166845409125,
+        28.178956932739485
+      ],
+      "torque_to_thrust_ratio_m": 0.014325438803768731,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.032947099952346334,
+      "motor_tau_down_s": 0.2859495648392064
+    },
+    {
+      "variant_id": "teacher_uav_random_0028",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0028.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0028",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.533409334551963,
+      "mass_kg": 0.11196462511382442,
+      "inertia_diag_kgm2": [
+        0.00012108469685197499,
+        0.00012108469685197499,
+        0.0002218271646328182
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.07263762434503429,
+      "mass_size_scale": 0.8399205754314623,
+      "rotor_radius_m": 0.013656983043714009,
+      "body_radius_m": 0.038675487252966864,
+      "body_height_m": 0.024701950080043358,
+      "arm_radius_m": 0.005864157795323649,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 2.192895152452798,
+      "torque_to_inertia_ratio": 510.8519844748207,
+      "thrust_curve_coeffs": [
+        0.019407853505967177,
+        0.07865287999786699,
+        0.5040934581681475
+      ],
+      "torque_to_thrust_ratio_m": 0.035596826739950106,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.09143596080307667,
+      "motor_tau_down_s": 0.16375959972602097
+    },
+    {
+      "variant_id": "teacher_uav_random_0029",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0029.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0029",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5136236761835589,
+      "mass_kg": 0.3975711558098985,
+      "inertia_diag_kgm2": [
+        0.0014356301795548814,
+        0.0014356301795548814,
+        0.002630074488944543
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.09426872462005809,
+      "mass_size_scale": 0.9873631168570046,
+      "rotor_radius_m": 0.03392377930879985,
+      "body_radius_m": 0.03138817856181778,
+      "body_height_m": 0.026424314722066338,
+      "arm_radius_m": 0.006365137180334212,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.2445431202176263,
+      "torque_to_inertia_ratio": 293.77679237170065,
+      "thrust_curve_coeffs": [
+        0.101964084984921,
+        0.4132228707283641,
+        2.648382944213606
+      ],
+      "torque_to_thrust_ratio_m": 0.020309914177296443,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.09737965242782773,
+      "motor_tau_down_s": 0.27273217026837204
+    },
+    {
+      "variant_id": "teacher_uav_random_0030",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0030.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0030",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.39501813073529923,
+      "mass_kg": 0.03353080568193135,
+      "inertia_diag_kgm2": [
+        9.075942589680972e-05,
+        9.075942589680972e-05,
+        0.00016627126824295542
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.045209039337499375,
+      "mass_size_scale": 0.9028777687296577,
+      "rotor_radius_m": 0.01976539038259332,
+      "body_radius_m": 0.005401943772930678,
+      "body_height_m": 0.018085163017771175,
+      "arm_radius_m": 0.003711701609607905,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 2.0192840886167542,
+      "torque_to_inertia_ratio": 116.97659200383087,
+      "thrust_curve_coeffs": [
+        0.0053520507089268,
+        0.021689889715124405,
+        0.13901247499238822
+      ],
+      "torque_to_thrust_ratio_m": 0.008808941157488155,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.0908226719803065,
+      "motor_tau_down_s": 0.04064227393206778
+    },
+    {
+      "variant_id": "teacher_uav_random_0031",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0031.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0031",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.4504857197904855,
+      "mass_kg": 0.03590183274701361,
+      "inertia_diag_kgm2": [
+        9.380900820907724e-06,
+        9.380900820907724e-06,
+        1.718581030390295e-05
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.03884692625926333,
+      "mass_size_scale": 1.07495047011923,
+      "rotor_radius_m": 0.015991343610555563,
+      "body_radius_m": 0.002788642085432775,
+      "body_height_m": 0.023105135566783633,
+      "arm_radius_m": 0.0055117656418301525,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 1.5534979898940438,
+      "torque_to_inertia_ratio": 801.0570476535909,
+      "thrust_curve_coeffs": [
+        0.004408655083489368,
+        0.01786665481203586,
+        0.11450901493168439
+      ],
+      "torque_to_thrust_ratio_m": 0.04858692222617182,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.06534997848239749,
+      "motor_tau_down_s": 0.2732944287586814
+    },
+    {
+      "variant_id": "teacher_uav_random_0032",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0032.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0032",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5082080423418192,
+      "mass_kg": 1.3200564170367606,
+      "inertia_diag_kgm2": [
+        0.0038861641079764283,
+        0.0038861641079764283,
+        0.0071194526458128165
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.14480677561497957,
+      "mass_size_scale": 0.9589181149189164,
+      "rotor_radius_m": 0.08931244453165395,
+      "body_radius_m": 0.031642794486542426,
+      "body_height_m": 0.04695096514357536,
+      "arm_radius_m": 0.006852547339512378,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.874999748762757,
+      "torque_to_inertia_ratio": 661.082913021154,
+      "thrust_curve_coeffs": [
+        0.4043365292721566,
+        1.638626987050319,
+        10.502109326095226
+      ],
+      "torque_to_thrust_ratio_m": 0.03193764186503611,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.08779876320122476,
+      "motor_tau_down_s": 0.16019766202779737
+    },
+    {
+      "variant_id": "teacher_uav_random_0033",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0033.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0033",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5219766844242923,
+      "mass_kg": 0.5726376481757913,
+      "inertia_diag_kgm2": [
+        0.0037170071066165203,
+        0.0037170071066165203,
+        0.006809557019321465
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.13227918495257066,
+      "mass_size_scale": 0.7946478222378088,
+      "rotor_radius_m": 0.0734752920194057,
+      "body_radius_m": 0.03470756827099663,
+      "body_height_m": 0.03812321575982206,
+      "arm_radius_m": 0.006000784560660898,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.5523595945350737,
+      "torque_to_inertia_ratio": 251.08394973600485,
+      "thrust_curve_coeffs": [
+        0.16079614279696497,
+        0.6516475260719108,
+        4.1764682352790645
+      ],
+      "torque_to_thrust_ratio_m": 0.02780860040830075,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.047812157893836554,
+      "motor_tau_down_s": 0.04771762768363731
+    },
+    {
+      "variant_id": "teacher_uav_random_0034",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0034.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0034",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.4483661918192528,
+      "mass_kg": 4.314056213772697,
+      "inertia_diag_kgm2": [
+        0.009860081156607347,
+        0.009860081156607347,
+        0.01806366867890466
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.2581346300082716,
+      "mass_size_scale": 0.7982799794920575,
+      "rotor_radius_m": 0.034650906897082986,
+      "body_radius_m": 0.08348272843564303,
+      "body_height_m": 0.044955451956417376,
+      "arm_radius_m": 0.01011422906744106,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 2.559817073521618,
+      "torque_to_inertia_ratio": 1002.731196488951,
+      "thrust_curve_coeffs": [
+        0.8729181805991304,
+        3.5376157845333185,
+        22.672901164508996
+      ],
+      "torque_to_thrust_ratio_m": 0.007498717065034763,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.032515368340113225,
+      "motor_tau_down_s": 0.14282383209499955
+    },
+    {
+      "variant_id": "teacher_uav_random_0035",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0035.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0035",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.38027355077896724,
+      "mass_kg": 3.466016852326756,
+      "inertia_diag_kgm2": [
+        0.012324869315406382,
+        0.012324869315406382,
+        0.022579160585824494
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.19165795598320876,
+      "mass_size_scale": 0.9995156839306162,
+      "rotor_radius_m": 0.06812709393738328,
+      "body_radius_m": 0.03844229269226225,
+      "body_height_m": 0.06470508026392302,
+      "arm_radius_m": 0.009049039097284686,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.010160612208163,
+      "torque_to_inertia_ratio": 749.6542026168376,
+      "thrust_curve_coeffs": [
+        1.098680065173089,
+        4.452545527280414,
+        28.53676906120629
+      ],
+      "torque_to_thrust_ratio_m": 0.022400735248995614,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.03329230410682883,
+      "motor_tau_down_s": 0.1571400864429776
+    },
+    {
+      "variant_id": "teacher_uav_random_0036",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0036.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0036",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.4764625280110769,
+      "mass_kg": 0.03220127068973109,
+      "inertia_diag_kgm2": [
+        3.062594103822349e-05,
+        3.062594103822349e-05,
+        5.610672398202544e-05
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.04559930340268532,
+      "mass_size_scale": 0.8831592806107791,
+      "rotor_radius_m": 0.015821771328070947,
+      "body_radius_m": 0.009712198872278373,
+      "body_height_m": 0.02135900915225355,
+      "arm_radius_m": 0.003819775064810149,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.660901482883519,
+      "torque_to_inertia_ratio": 608.770825928125,
+      "thrust_curve_coeffs": [
+        0.009318368033987516,
+        0.037763912558791524,
+        0.24203234867225473
+      ],
+      "torque_to_thrust_ratio_m": 0.044657447693550865,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.07270838200343564,
+      "motor_tau_down_s": 0.156140872060279
+    },
+    {
+      "variant_id": "teacher_uav_random_0037",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0037.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0037",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.48620128927141143,
+      "mass_kg": 0.43461117330600546,
+      "inertia_diag_kgm2": [
+        0.0002890433055469973,
+        0.0002890433055469973,
+        0.0005295273357620991
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.10876731151460467,
+      "mass_size_scale": 0.8815388917411577,
+      "rotor_radius_m": 0.049811775441398275,
+      "body_radius_m": 0.02998719800859079,
+      "body_height_m": 0.034447725169514956,
+      "arm_radius_m": 0.006205117495580317,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 1.9351332738488836,
+      "torque_to_inertia_ratio": 1097.6686490302457,
+      "thrust_curve_coeffs": [
+        0.06647993335229495,
+        0.26941867726982693,
+        1.7267287952293453
+      ],
+      "torque_to_thrust_ratio_m": 0.040970354513981636,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.09418211856637065,
+      "motor_tau_down_s": 0.26558437487883607
+    },
+    {
+      "variant_id": "teacher_uav_random_0038",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0038.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0038",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.44723302014974703,
+      "mass_kg": 2.967455279540504,
+      "inertia_diag_kgm2": [
+        0.007052138488866077,
+        0.007052138488866077,
+        0.012919517711602654
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.19748601681016012,
+      "mass_size_scale": 0.9210812730545255,
+      "rotor_radius_m": 0.07555379964271089,
+      "body_radius_m": 0.06067327137989445,
+      "body_height_m": 0.058493564973260456,
+      "arm_radius_m": 0.009563608778180226,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.3165255823099065,
+      "torque_to_inertia_ratio": 955.8881248022285,
+      "thrust_curve_coeffs": [
+        0.7779404287667662,
+        3.152705948160053,
+        20.20597903138943
+      ],
+      "torque_to_thrust_ratio_m": 0.008390281334835211,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.03312486337970887,
+      "motor_tau_down_s": 0.28225818724032326
+    },
+    {
+      "variant_id": "teacher_uav_random_0039",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0039.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0039",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.43402222321496414,
+      "mass_kg": 3.852642997870781,
+      "inertia_diag_kgm2": [
+        0.014967234424880089,
+        0.014967234424880089,
+        0.027419973466380324
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.23081355751124072,
+      "mass_size_scale": 0.8597348199253604,
+      "rotor_radius_m": 0.06922285339605169,
+      "body_radius_m": 0.07673456457725794,
+      "body_height_m": 0.04407257089011046,
+      "arm_radius_m": 0.007772758872548202,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.806741381587246,
+      "torque_to_inertia_ratio": 990.4972894954369,
+      "thrust_curve_coeffs": [
+        1.463822206414746,
+        5.9323320996808135,
+        38.020855729772485
+      ],
+      "torque_to_thrust_ratio_m": 0.04499474304343945,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.084557699748642,
+      "motor_tau_down_s": 0.21859565683753873
+    },
+    {
+      "variant_id": "teacher_uav_random_0040",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0040.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0040",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.48728362085971166,
+      "mass_kg": 0.3588841701168048,
+      "inertia_diag_kgm2": [
+        0.0002753593793704412,
+        0.0002753593793704412,
+        0.0005044583830066483
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.10933835001452288,
+      "mass_size_scale": 0.8227195683310539,
+      "rotor_radius_m": 0.06313453406797717,
+      "body_radius_m": 0.025503771199122477,
+      "body_height_m": 0.03006044777994463,
+      "arm_radius_m": 0.006164063673348363,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 1.8970571347319813,
+      "torque_to_inertia_ratio": 937.6297296668744,
+      "thrust_curve_coeffs": [
+        0.05381626102987539,
+        0.21809747891054768,
+        1.3978065693812374
+      ],
+      "torque_to_thrust_ratio_m": 0.03804257037457021,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.03214905921663343,
+      "motor_tau_down_s": 0.15061402176613586
+    },
+    {
+      "variant_id": "teacher_uav_random_0041",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0041.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0041",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5448647025681936,
+      "mass_kg": 0.031193668959181096,
+      "inertia_diag_kgm2": [
+        4.6400111749131246e-05,
+        4.6400111749131246e-05,
+        8.500500472440845e-05
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.0415222542073774,
+      "mass_size_scale": 0.9596528087009244,
+      "rotor_radius_m": 0.018931716963044062,
+      "body_radius_m": 0.0025627915215422226,
+      "body_height_m": 0.024145309559594357,
+      "arm_radius_m": 0.005782439861968964,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.717488236905648,
+      "torque_to_inertia_ratio": 456.7338451926348,
+      "thrust_curve_coeffs": [
+        0.011632045502853924,
+        0.04714039493261854,
+        0.3021270766136006
+      ],
+      "torque_to_thrust_ratio_m": 0.00632198784906439,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.054351440909903764,
+      "motor_tau_down_s": 0.032690345154500824
+    },
+    {
+      "variant_id": "teacher_uav_random_0042",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0042.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0042",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5218351217238418,
+      "mass_kg": 3.0461713852369097,
+      "inertia_diag_kgm2": [
+        0.07331890561811313,
+        0.07331890561811313,
+        0.13432023509238328
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.1920194259467703,
+      "mass_size_scale": 0.9556067008606314,
+      "rotor_radius_m": 0.03675464557511056,
+      "body_radius_m": 0.08288374743160294,
+      "body_height_m": 0.06315273293309893,
+      "arm_radius_m": 0.006916687135157528,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 1.7468116401736558,
+      "torque_to_inertia_ratio": 48.33409801263373,
+      "thrust_curve_coeffs": [
+        0.4206096369993848,
+        1.7045758973132967,
+        10.924781887326128
+      ],
+      "torque_to_thrust_ratio_m": 0.021610856622651158,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.031725501010530906,
+      "motor_tau_down_s": 0.1933090241467434
+    },
+    {
+      "variant_id": "teacher_uav_random_0043",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0043.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0043",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5416295789974995,
+      "mass_kg": 0.15784547366696494,
+      "inertia_diag_kgm2": [
+        0.00017602528717832876,
+        0.00017602528717832876,
+        0.0003224783261106983
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.07814994932144559,
+      "mass_size_scale": 0.8753631338147643,
+      "rotor_radius_m": 0.02173766052071828,
+      "body_radius_m": 0.03541557217049851,
+      "body_height_m": 0.025204475495238174,
+      "arm_radius_m": 0.0054882246228568025,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 1.8933686254056443,
+      "torque_to_inertia_ratio": 460.19824913602514,
+      "thrust_curve_coeffs": [
+        0.023623601961808568,
+        0.09573775531890841,
+        0.6135919772711858
+      ],
+      "torque_to_thrust_ratio_m": 0.026301668124205025,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.050484239017548144,
+      "motor_tau_down_s": 0.2830242479381768
+    },
+    {
+      "variant_id": "teacher_uav_random_0044",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0044.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0044",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.4082119038290708,
+      "mass_kg": 1.669186183757939,
+      "inertia_diag_kgm2": [
+        0.002017974038316939,
+        0.002017974038316939,
+        0.0036969284381966326
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.1581917902221617,
+      "mass_size_scale": 0.9491989043560213,
+      "rotor_radius_m": 0.06023318674727027,
+      "body_radius_m": 0.030875979564467776,
+      "body_height_m": 0.050871562132605117,
+      "arm_radius_m": 0.010797828691783706,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 2.1441594256130445,
+      "torque_to_inertia_ratio": 973.0927456801251,
+      "thrust_curve_coeffs": [
+        0.28290502555476515,
+        1.1465098404061536,
+        7.3480857953303484
+      ],
+      "torque_to_thrust_ratio_m": 0.0192151138400656,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.04699870829705896,
+      "motor_tau_down_s": 0.2338117715691402
+    },
+    {
+      "variant_id": "teacher_uav_random_0045",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0045.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0045",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.4344377492338838,
+      "mass_kg": 0.6706511172064679,
+      "inertia_diag_kgm2": [
+        0.0008948928724016299,
+        0.0008948928724016299,
+        0.001639443742239786
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.12210785176840773,
+      "mass_size_scale": 0.9073918384924503,
+      "rotor_radius_m": 0.02281049197002663,
+      "body_radius_m": 0.018373332104957056,
+      "body_height_m": 0.026286997395544926,
+      "arm_radius_m": 0.006186509036021578,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 1.6618948691592446,
+      "torque_to_inertia_ratio": 527.4687745220103,
+      "thrust_curve_coeffs": [
+        0.08810062857103296,
+        0.35703938947208097,
+        2.2882979052528825
+      ],
+      "torque_to_thrust_ratio_m": 0.029784972993684707,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.08186151739096453,
+      "motor_tau_down_s": 0.06841653793745232
+    },
+    {
+      "variant_id": "teacher_uav_random_0046",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0046.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0046",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.44417750848987175,
+      "mass_kg": 1.6755725991612211,
+      "inertia_diag_kgm2": [
+        0.0021112357011055668,
+        0.0021112357011055668,
+        0.0038677838044253983
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.17895640972105237,
+      "mass_size_scale": 0.8401304654478433,
+      "rotor_radius_m": 0.08650054864250713,
+      "body_radius_m": 0.02779643817488828,
+      "body_height_m": 0.04179575621831541,
+      "arm_radius_m": 0.008723209294815834,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 1.795944931866264,
+      "torque_to_inertia_ratio": 884.6893853356264,
+      "thrust_curve_coeffs": [
+        0.23786748088600088,
+        0.9639892646432668,
+        6.178294832486392
+      ],
+      "torque_to_thrust_ratio_m": 0.01943019512935268,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.04427931931623638,
+      "motor_tau_down_s": 0.10919414689490238
+    },
+    {
+      "variant_id": "teacher_uav_random_0047",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0047.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0047",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.39959153377940104,
+      "mass_kg": 4.398330296601719,
+      "inertia_diag_kgm2": [
+        0.025970541546163697,
+        0.025970541546163697,
+        0.047578032112571896
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.22136961802861824,
+      "mass_size_scale": 0.9368804423280398,
+      "rotor_radius_m": 0.04413414058198457,
+      "body_radius_m": 0.075092698945397,
+      "body_height_m": 0.059217698001873,
+      "arm_radius_m": 0.013686461366262167,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.287809579671572,
+      "torque_to_inertia_ratio": 557.5506853818232,
+      "thrust_curve_coeffs": [
+        1.490740799925971,
+        6.041423241805251,
+        38.72003077702457
+      ],
+      "torque_to_thrust_ratio_m": 0.022944960730836773,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.0837348519974895,
+      "motor_tau_down_s": 0.14656345380231028
+    },
+    {
+      "variant_id": "teacher_uav_random_0048",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0048.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0048",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5037268519085684,
+      "mass_kg": 0.7882253590828024,
+      "inertia_diag_kgm2": [
+        0.00185039629805775,
+        0.00185039629805775,
+        0.0033899260180417982
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.12048072714090129,
+      "mass_size_scale": 0.9705221755704855,
+      "rotor_radius_m": 0.05316434988947117,
+      "body_radius_m": 0.031582974219403766,
+      "body_height_m": 0.028250794866912315,
+      "arm_radius_m": 0.006004485609490908,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.779866262016596,
+      "torque_to_inertia_ratio": 850.8303856919892,
+      "thrust_curve_coeffs": [
+        0.2978138946314718,
+        1.2069299940328069,
+        7.735324052664807
+      ],
+      "torque_to_thrust_ratio_m": 0.03284309831105536,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.030544365460510495,
+      "motor_tau_down_s": 0.11061123267489262
+    },
+    {
+      "variant_id": "teacher_uav_random_0049",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0049.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0049",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5468030274236492,
+      "mass_kg": 1.6270653824723655,
+      "inertia_diag_kgm2": [
+        0.0031471950432734913,
+        0.0031471950432734913,
+        0.005765661319277036
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.15081950786315929,
+      "mass_size_scale": 0.9871513060054298,
+      "rotor_radius_m": 0.029330897918485036,
+      "body_radius_m": 0.07788232294101949,
+      "body_height_m": 0.037388665137217655,
+      "arm_radius_m": 0.009090708455123588,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.4082284058039027,
+      "torque_to_inertia_ratio": 921.7042105992509,
+      "thrust_curve_coeffs": [
+        0.43834141418185624,
+        1.7764362574738386,
+        11.385341468355056
+      ],
+      "torque_to_thrust_ratio_m": 0.015456322464856034,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.08333965091683981,
+      "motor_tau_down_s": 0.1056238638658651
+    },
+    {
+      "variant_id": "teacher_uav_random_0050",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0050.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0050",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.4690819830972839,
+      "mass_kg": 0.08827696209093834,
+      "inertia_diag_kgm2": [
+        0.00024406632518666718,
+        0.00024406632518666718,
+        0.0004471295077419743
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.05779844045123579,
+      "mass_size_scale": 0.9751525967065144,
+      "rotor_radius_m": 0.020031776611034523,
+      "body_radius_m": 0.015353985013945812,
+      "body_height_m": 0.022880725197824144,
+      "arm_radius_m": 0.005800618864402407,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.593013065604198,
+      "torque_to_inertia_ratio": 333.0253795566674,
+      "thrust_curve_coeffs": [
+        0.03204969254238988,
+        0.12988559609284323,
+        0.8324485931404951
+      ],
+      "torque_to_thrust_ratio_m": 0.01775284267372199,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.08286559981911121,
+      "motor_tau_down_s": 0.2753690678099419
+    },
+    {
+      "variant_id": "teacher_uav_random_0051",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0051.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0051",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.45396682044032294,
+      "mass_kg": 0.03352304462423772,
+      "inertia_diag_kgm2": [
+        1.97901804371793e-05,
+        1.97901804371793e-05,
+        3.6255610560912475e-05
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.04410451150901268,
+      "mass_size_scale": 0.9254175061439539,
+      "rotor_radius_m": 0.012029876566812599,
+      "body_radius_m": 0.012008623982841703,
+      "body_height_m": 0.019695777769289293,
+      "arm_radius_m": 0.005274604600872389,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.272827650745986,
+      "torque_to_inertia_ratio": 1107.1745819145488,
+      "thrust_curve_coeffs": [
+        0.01132237769648134,
+        0.04588542540152964,
+        0.2940838628007127
+      ],
+      "torque_to_thrust_ratio_m": 0.012359964125336582,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.059038128035261296,
+      "motor_tau_down_s": 0.10821682636694556
+    },
+    {
+      "variant_id": "teacher_uav_random_0052",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0052.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0052",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.48940638619738497,
+      "mass_kg": 1.3206242499096894,
+      "inertia_diag_kgm2": [
+        0.007447107592619133,
+        0.007447107592619133,
+        0.013643101109678252
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.16677364328023653,
+      "mass_size_scale": 0.8327319892180122,
+      "rotor_radius_m": 0.06442627165376871,
+      "body_radius_m": 0.047149291201994015,
+      "body_height_m": 0.05005528229709663,
+      "arm_radius_m": 0.010472240901740832,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.6949889118669494,
+      "torque_to_inertia_ratio": 379.0148350085537,
+      "thrust_curve_coeffs": [
+        0.38571916219424046,
+        1.563177657313501,
+        10.018547712781984
+      ],
+      "torque_to_thrust_ratio_m": 0.021731194560009857,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.07401676341628204,
+      "motor_tau_down_s": 0.07240889112122742
+    },
+    {
+      "variant_id": "teacher_uav_random_0053",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0053.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0053",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.48041089617970967,
+      "mass_kg": 0.5516476784713472,
+      "inertia_diag_kgm2": [
+        0.0015225036269096034,
+        0.0015225036269096034,
+        0.0027892266444983936
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.1162880268061211,
+      "mass_size_scale": 0.8927403661080486,
+      "rotor_radius_m": 0.02208564375508504,
+      "body_radius_m": 0.05498722561890528,
+      "body_height_m": 0.0301472680798852,
+      "arm_radius_m": 0.007011580846498816,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.5687186616495246,
+      "torque_to_inertia_ratio": 521.5245849854614,
+      "thrust_curve_coeffs": [
+        0.15561552215781016,
+        0.6306523792711255,
+        4.041908430783122
+      ],
+      "torque_to_thrust_ratio_m": 0.02645218615977926,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.07862869430415109,
+      "motor_tau_down_s": 0.11592484774466105
+    },
+    {
+      "variant_id": "teacher_uav_random_0054",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0054.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0054",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.487259304447933,
+      "mass_kg": 0.04591090949353267,
+      "inertia_diag_kgm2": [
+        0.0003918270638300122,
+        0.0003918270638300122,
+        0.0007178271809365824
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.04990306611108781,
+      "mass_size_scale": 0.908275592927753,
+      "rotor_radius_m": 0.018737558695822665,
+      "body_radius_m": 0.011068062095191927,
+      "body_height_m": 0.02121222863036132,
+      "arm_radius_m": 0.0037726082818570527,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 2.5506480336177346,
+      "torque_to_inertia_ratio": 51.72770903722049,
+      "thrust_curve_coeffs": [
+        0.009256466587216516,
+        0.03751304880082483,
+        0.24042454004165004
+      ],
+      "torque_to_thrust_ratio_m": 0.028707260929426534,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.03465197807612041,
+      "motor_tau_down_s": 0.26411963956036183
+    },
+    {
+      "variant_id": "teacher_uav_random_0055",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0055.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0055",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5003227868271625,
+      "mass_kg": 2.3994722082853635,
+      "inertia_diag_kgm2": [
+        0.005829170556156611,
+        0.005829170556156611,
+        0.010679040458878911
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.19196852064939338,
+      "mass_size_scale": 0.8827711509726804,
+      "rotor_radius_m": 0.023466361202293166,
+      "body_radius_m": 0.030298478277122457,
+      "body_height_m": 0.05216894758715735,
+      "arm_radius_m": 0.013435454473592724,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.841526529810608,
+      "torque_to_inertia_ratio": 1052.8507973464798,
+      "thrust_curve_coeffs": [
+        0.7286154373162446,
+        2.95280993017636,
+        18.92482727976667
+      ],
+      "torque_to_thrust_ratio_m": 0.03648586130264169,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.08089699680396029,
+      "motor_tau_down_s": 0.09120549610244885
+    },
+    {
+      "variant_id": "teacher_uav_random_0056",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0056.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0056",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5320784795087941,
+      "mass_kg": 0.32230738141026793,
+      "inertia_diag_kgm2": [
+        0.00038510798240070846,
+        0.00038510798240070846,
+        0.0007055178237580979
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.10300424285373846,
+      "mass_size_scale": 0.8425736602596411,
+      "rotor_radius_m": 0.02085311449000817,
+      "body_radius_m": 0.03454903251576499,
+      "body_height_m": 0.033991248064634584,
+      "arm_radius_m": 0.006526806305858226,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 1.8691109345783754,
+      "torque_to_inertia_ratio": 558.8585984896807,
+      "thrust_curve_coeffs": [
+        0.047619423953879636,
+        0.19298398128677538,
+        1.2368518800652422
+      ],
+      "torque_to_thrust_ratio_m": 0.03689724908499071,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.06669133091066046,
+      "motor_tau_down_s": 0.06489021954233826
+    },
+    {
+      "variant_id": "teacher_uav_random_0057",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0057.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0057",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.4276695192356098,
+      "mass_kg": 0.7543906231563907,
+      "inertia_diag_kgm2": [
+        0.005178696174321948,
+        0.005178696174321948,
+        0.00948737139135781
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.12424538838709957,
+      "mass_size_scale": 0.927451891413795,
+      "rotor_radius_m": 0.039387312237689306,
+      "body_radius_m": 0.05569026932694022,
+      "body_height_m": 0.0317169447210537,
+      "arm_radius_m": 0.00659380923935984,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.262682087288757,
+      "torque_to_inertia_ratio": 267.58581362333564,
+      "thrust_curve_coeffs": [
+        0.25418974951989165,
+        1.0301374059490347,
+        6.60224428358245
+      ],
+      "torque_to_thrust_ratio_m": 0.04730155899518797,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.0710571181006714,
+      "motor_tau_down_s": 0.043444181565731516
+    },
+    {
+      "variant_id": "teacher_uav_random_0058",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0058.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0058",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.42061421634470275,
+      "mass_kg": 0.2248675759665379,
+      "inertia_diag_kgm2": [
+        0.0001366354982030252,
+        0.0001366354982030252,
+        0.00025031623270794216
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.0836517679585758,
+      "mass_size_scale": 0.9201812875588412,
+      "rotor_radius_m": 0.03499487984523955,
+      "body_radius_m": 0.014887869068374401,
+      "body_height_m": 0.02710206069755082,
+      "arm_radius_m": 0.005911568576988754,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 1.7962997261325477,
+      "torque_to_inertia_ratio": 857.7115044583267,
+      "thrust_curve_coeffs": [
+        0.03192893623562684,
+        0.12939621527069825,
+        0.8293121069622025
+      ],
+      "torque_to_thrust_ratio_m": 0.02804533927751441,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.04990967932343588,
+      "motor_tau_down_s": 0.26691351256070256
+    },
+    {
+      "variant_id": "teacher_uav_random_0059",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0059.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0059",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.3930839185970936,
+      "mass_kg": 0.8062105575842214,
+      "inertia_diag_kgm2": [
+        0.001162718868408264,
+        0.001162718868408264,
+        0.0021301009669239396
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.12587159947470633,
+      "mass_size_scale": 0.9359686839654012,
+      "rotor_radius_m": 0.04808497051748217,
+      "body_radius_m": 0.05603819737106203,
+      "body_height_m": 0.04199048404005743,
+      "arm_radius_m": 0.00861356606299352,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.7115780110569125,
+      "torque_to_inertia_ratio": 1123.5285656116994,
+      "thrust_curve_coeffs": [
+        0.2365298093682319,
+        0.9585681748080979,
+        6.143550574906445
+      ],
+      "torque_to_thrust_ratio_m": 0.031143206100591323,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.0643141444611002,
+      "motor_tau_down_s": 0.2201115406932396
+    },
+    {
+      "variant_id": "teacher_uav_random_0060",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0060.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0060",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.4179007479672414,
+      "mass_kg": 0.27960794737992406,
+      "inertia_diag_kgm2": [
+        0.0001246828071484379,
+        0.0001246828071484379,
+        0.00022841890269593827
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.09067076354452712,
+      "mass_size_scale": 0.9128977559607434,
+      "rotor_radius_m": 0.039182280671408276,
+      "body_radius_m": 0.015332796719350587,
+      "body_height_m": 0.029584814116149147,
+      "arm_radius_m": 0.006236103207828493,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 1.653325387715821,
+      "torque_to_inertia_ratio": 1165.983920291215,
+      "thrust_curve_coeffs": [
+        0.036541523786237005,
+        0.1480893332389605,
+        0.949117999395156
+      ],
+      "torque_to_thrust_ratio_m": 0.022843151912835112,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.0944974339415737,
+      "motor_tau_down_s": 0.15250012652627398
+    },
+    {
+      "variant_id": "teacher_uav_random_0061",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0061.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0061",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.45490292064211846,
+      "mass_kg": 0.07338098717958916,
+      "inertia_diag_kgm2": [
+        0.0009209055460436114,
+        0.0009209055460436114,
+        0.0016870989603518963
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.057895694774654484,
+      "mass_size_scale": 0.9153513407274861,
+      "rotor_radius_m": 0.026231245074567502,
+      "body_radius_m": 0.011596742597740491,
+      "body_height_m": 0.02257750723053101,
+      "arm_radius_m": 0.00536684768494931,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.589912647751509,
+      "torque_to_inertia_ratio": 73.44177518418988,
+      "thrust_curve_coeffs": [
+        0.02662359989017334,
+        0.10789564166017618,
+        0.6915129760947655
+      ],
+      "torque_to_thrust_ratio_m": 0.006995863642960263,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.05580928881174413,
+      "motor_tau_down_s": 0.08658965859477159
+    },
+    {
+      "variant_id": "teacher_uav_random_0062",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0062.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0062",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.442186211787612,
+      "mass_kg": 0.15884755264162345,
+      "inertia_diag_kgm2": [
+        0.00011308201076445554,
+        0.00011308201076445554,
+        0.00020716624372048257
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.08063145870045842,
+      "mass_size_scale": 0.8502146187842797,
+      "rotor_radius_m": 0.021334295504159134,
+      "body_radius_m": 0.035475407469236164,
+      "body_height_m": 0.02561487618582929,
+      "arm_radius_m": 0.005877626739500313,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 2.205675552632434,
+      "torque_to_inertia_ratio": 866.4772528287464,
+      "thrust_curve_coeffs": [
+        0.02769497421830918,
+        0.112237527095253,
+        0.7193405145650307
+      ],
+      "torque_to_thrust_ratio_m": 0.007002630559814434,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.09539284220813338,
+      "motor_tau_down_s": 0.04953118758265885
+    },
+    {
+      "variant_id": "teacher_uav_random_0063",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0063.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0063",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5338468316398063,
+      "mass_kg": 2.267766101153733,
+      "inertia_diag_kgm2": [
+        0.020159344069461266,
+        0.020159344069461266,
+        0.03693191833525304
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.2069226073901473,
+      "mass_size_scale": 0.8037069419409839,
+      "rotor_radius_m": 0.07755284118244246,
+      "body_radius_m": 0.10767277832118863,
+      "body_height_m": 0.05009699010716238,
+      "arm_radius_m": 0.0071853762543055795,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 1.6661398724467933,
+      "torque_to_inertia_ratio": 134.51331496035675,
+      "thrust_curve_coeffs": [
+        0.2986678834782244,
+        1.2103908962012255,
+        7.757505289289672
+      ],
+      "torque_to_thrust_ratio_m": 0.009442869627341088,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.08358089618955328,
+      "motor_tau_down_s": 0.14178346908650002
+    },
+    {
+      "variant_id": "teacher_uav_random_0064",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0064.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0064",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.436968736510404,
+      "mass_kg": 0.7419971418446911,
+      "inertia_diag_kgm2": [
+        0.003460986967317429,
+        0.003460986967317429,
+        0.00634052812412553
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.1432826965722817,
+      "mass_size_scale": 0.7997972499810702,
+      "rotor_radius_m": 0.07757480046453061,
+      "body_radius_m": 0.021068882113180767,
+      "body_height_m": 0.029278135878753216,
+      "arm_radius_m": 0.007974650701242944,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 1.7700015855061282,
+      "torque_to_inertia_ratio": 188.57915442386602,
+      "thrust_curve_coeffs": [
+        0.10381370608225848,
+        0.42071870359652125,
+        2.6964244185049773
+      ],
+      "torque_to_thrust_ratio_m": 0.0441991688873978,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.09541226219123042,
+      "motor_tau_down_s": 0.11629118955553076
+    },
+    {
+      "variant_id": "teacher_uav_random_0065",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0065.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0065",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.3737460473401422,
+      "mass_kg": 1.2346269165830264,
+      "inertia_diag_kgm2": [
+        0.0020105499730562384,
+        0.0020105499730562384,
+        0.003683327550639029
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.1392850437357907,
+      "mass_size_scale": 0.9749454963931278,
+      "rotor_radius_m": 0.05555001823719198,
+      "body_radius_m": 0.02839935062612663,
+      "body_height_m": 0.031631983201778305,
+      "arm_radius_m": 0.007656667887795087,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 2.4992702687925616,
+      "torque_to_inertia_ratio": 741.4170865417259,
+      "thrust_curve_coeffs": [
+        0.24390896953726487,
+        0.9884731923352315,
+        6.3352145508758015
+      ],
+      "torque_to_thrust_ratio_m": 0.029127426173880946,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.04826915837137576,
+      "motor_tau_down_s": 0.09258272636287491
+    },
+    {
+      "variant_id": "teacher_uav_random_0066",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0066.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0066",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.37364886249773116,
+      "mass_kg": 2.7353310919877614,
+      "inertia_diag_kgm2": [
+        0.005387592387431006,
+        0.005387592387431006,
+        0.009870069253773603
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.19616834204586725,
+      "mass_size_scale": 0.9024308937205329,
+      "rotor_radius_m": 0.042451800993626096,
+      "body_radius_m": 0.08821726818504713,
+      "body_height_m": 0.054678343803721594,
+      "arm_radius_m": 0.011736377170057107,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 1.8461526826323316,
+      "torque_to_inertia_ratio": 637.7283482014592,
+      "thrust_curve_coeffs": [
+        0.39916855816375113,
+        1.6176831041373074,
+        10.367878076516378
+      ],
+      "torque_to_thrust_ratio_m": 0.043659311884937185,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.038525572396283014,
+      "motor_tau_down_s": 0.2042031795797564
+    },
+    {
+      "variant_id": "teacher_uav_random_0067",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0067.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0067",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.3967206349569513,
+      "mass_kg": 2.3635276717572613,
+      "inertia_diag_kgm2": [
+        0.004455305632510254,
+        0.004455305632510254,
+        0.008162119918758785
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.19815497439967272,
+      "mass_size_scale": 0.8509188803888973,
+      "rotor_radius_m": 0.06847023678762608,
+      "body_radius_m": 0.08538730771586146,
+      "body_height_m": 0.05526730926612045,
+      "arm_radius_m": 0.007743849232426297,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 2.7561663151045845,
+      "torque_to_inertia_ratio": 1004.8878682093302,
+      "thrust_curve_coeffs": [
+        0.5149261167001381,
+        2.086805841363718,
+        13.374528346922007
+      ],
+      "torque_to_thrust_ratio_m": 0.01580612393405604,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.06627073080484785,
+      "motor_tau_down_s": 0.21215435362140486
+    },
+    {
+      "variant_id": "teacher_uav_random_0068",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0068.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0068",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.365291241013379,
+      "mass_kg": 1.6246269067307963,
+      "inertia_diag_kgm2": [
+        0.01116574032618621,
+        0.01116574032618621,
+        0.020455636277573137
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.1508348792537708,
+      "mass_size_scale": 0.9865573639468528,
+      "rotor_radius_m": 0.057869610068959354,
+      "body_radius_m": 0.03811717595655533,
+      "body_height_m": 0.04038738443913872,
+      "arm_radius_m": 0.006115266564625823,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 2.5039086679906504,
+      "torque_to_inertia_ratio": 190.5945138419796,
+      "thrust_curve_coeffs": [
+        0.32155179095431896,
+        1.303130942288556,
+        8.351884675576654
+      ],
+      "torque_to_thrust_ratio_m": 0.02280113832642094,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.09830296056250887,
+      "motor_tau_down_s": 0.16782811982655327
+    },
+    {
+      "variant_id": "teacher_uav_random_0069",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0069.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0069",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.4682056101151417,
+      "mass_kg": 2.5825113539744606,
+      "inertia_diag_kgm2": [
+        0.006982299132925539,
+        0.006982299132925539,
+        0.012791572011519587
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.16377635053857828,
+      "mass_size_scale": 1.060398567778775,
+      "rotor_radius_m": 0.0741580450587571,
+      "body_radius_m": 0.04951833401492983,
+      "body_height_m": 0.04671323615143254,
+      "arm_radius_m": 0.00716640770831328,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.235053548238604,
+      "torque_to_inertia_ratio": 889.7702854370264,
+      "thrust_curve_coeffs": [
+        0.8645297706494723,
+        3.503620649474178,
+        22.45502325344814
+      ],
+      "torque_to_thrust_ratio_m": 0.04172782943037175,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.08319765781553434,
+      "motor_tau_down_s": 0.1254348486981895
+    },
+    {
+      "variant_id": "teacher_uav_random_0070",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0070.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0070",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.540665176119464,
+      "mass_kg": 1.6274772251036829,
+      "inertia_diag_kgm2": [
+        0.012642632222423667,
+        0.012642632222423667,
+        0.02316130223148016
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.14214215412786416,
+      "mass_size_scale": 1.0475023095741947,
+      "rotor_radius_m": 0.055456816642721896,
+      "body_radius_m": 0.03667781953041534,
+      "body_height_m": 0.035628455930033394,
+      "arm_radius_m": 0.0060499095989702545,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.652834487799794,
+      "torque_to_inertia_ratio": 295.2853671044561,
+      "thrust_curve_coeffs": [
+        0.5985650173884846,
+        2.4257634915217534,
+        15.546938741116692
+      ],
+      "torque_to_thrust_ratio_m": 0.03437435390306023,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.07625944958281143,
+      "motor_tau_down_s": 0.16356871387730454
+    },
+    {
+      "variant_id": "teacher_uav_random_0071",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0071.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0071",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.35765757309668855,
+      "mass_kg": 0.8937647379990245,
+      "inertia_diag_kgm2": [
+        0.0009706366320551158,
+        0.0009706366320551158,
+        0.0017782063099249722
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.11966267575757879,
+      "mass_size_scale": 1.0189556247452405,
+      "rotor_radius_m": 0.06544235920398914,
+      "body_radius_m": 0.021279633071832886,
+      "body_height_m": 0.03447872668910382,
+      "arm_radius_m": 0.007671595629371012,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 2.598802808409812,
+      "torque_to_inertia_ratio": 993.1677064824696,
+      "thrust_curve_coeffs": [
+        0.18360113062717884,
+        0.744067739910146,
+        4.768797787605935
+      ],
+      "torque_to_thrust_ratio_m": 0.0403415937582237,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.05688646313595979,
+      "motor_tau_down_s": 0.04597868260993897
+    },
+    {
+      "variant_id": "teacher_uav_random_0072",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0072.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0072",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.38024324231359297,
+      "mass_kg": 2.2816165698359314,
+      "inertia_diag_kgm2": [
+        0.01890074590106863,
+        0.01890074590106863,
+        0.03462616649075773
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.19324051162358016,
+      "mass_size_scale": 0.8623606888885939,
+      "rotor_radius_m": 0.07168025322391108,
+      "body_radius_m": 0.07606643242808817,
+      "body_height_m": 0.039965845302133755,
+      "arm_radius_m": 0.011054908869262699,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.865919834923978,
+      "torque_to_inertia_ratio": 393.6868067062852,
+      "thrust_curve_coeffs": [
+        0.8775793985356681,
+        3.556505983539287,
+        22.793970167229066
+      ],
+      "torque_to_thrust_ratio_m": 0.021036105795291735,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.0677659313684166,
+      "motor_tau_down_s": 0.22772473246021724
+    },
+    {
+      "variant_id": "teacher_uav_random_0073",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0073.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0073",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5284857867985718,
+      "mass_kg": 0.027837718908831743,
+      "inertia_diag_kgm2": [
+        0.00011803960488910639,
+        0.00011803960488910639,
+        0.0002162485561568429
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.03875004486104529,
+      "mass_size_scale": 0.9900229164420054,
+      "rotor_radius_m": 0.008230918275885646,
+      "body_radius_m": 0.01042362290923126,
+      "body_height_m": 0.02233020724896042,
+      "arm_radius_m": 0.0038503818323636046,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.6974048406975766,
+      "torque_to_inertia_ratio": 117.1923133157934,
+      "thrust_curve_coeffs": [
+        0.008135972243395339,
+        0.03297209803902322,
+        0.2113211737955579
+      ],
+      "torque_to_thrust_ratio_m": 0.007808259543193748,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.09804652710615318,
+      "motor_tau_down_s": 0.14411628132074844
+    },
+    {
+      "variant_id": "teacher_uav_random_0074",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0074.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0074",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.48732932315012023,
+      "mass_kg": 0.19807305816676593,
+      "inertia_diag_kgm2": [
+        0.00033914406453958645,
+        0.00033914406453958645,
+        0.0006213119262365224
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.08405711424269852,
+      "mass_size_scale": 0.8778228904671124,
+      "rotor_radius_m": 0.023025817559967444,
+      "body_radius_m": 0.04064796217784344,
+      "body_height_m": 0.027674931950843744,
+      "arm_radius_m": 0.005955609713125942,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.0232461280911593,
+      "torque_to_inertia_ratio": 514.7699439039206,
+      "thrust_curve_coeffs": [
+        0.047334491923763794,
+        0.19182925674367435,
+        1.2294511454935493
+      ],
+      "torque_to_thrust_ratio_m": 0.016868340551977987,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.06719356750191775,
+      "motor_tau_down_s": 0.2286219662783256
+    },
+    {
+      "variant_id": "teacher_uav_random_0075",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0075.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0075",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.3796335772866717,
+      "mass_kg": 0.8226026048180128,
+      "inertia_diag_kgm2": [
+        0.002924547754176887,
+        0.002924547754176887,
+        0.0053577714856520575
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.12470466111659832,
+      "mass_size_scale": 0.9510870075866171,
+      "rotor_radius_m": 0.07321763126190572,
+      "body_radius_m": 0.023195330236212248,
+      "body_height_m": 0.03179103822597288,
+      "arm_radius_m": 0.006008488517203343,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 1.6467866635065496,
+      "torque_to_inertia_ratio": 200.34356833501917,
+      "thrust_curve_coeffs": [
+        0.10707947400334686,
+        0.4339536578030373,
+        2.7812484431921938
+      ],
+      "torque_to_thrust_ratio_m": 0.04409840378753054,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.06597542173269122,
+      "motor_tau_down_s": 0.22775740794012272
+    },
+    {
+      "variant_id": "teacher_uav_random_0076",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0076.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0076",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.4695756794566787,
+      "mass_kg": 0.4155474185448092,
+      "inertia_diag_kgm2": [
+        0.0007747941085953671,
+        0.0007747941085953671,
+        0.0014194228069467124
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.10085102084691226,
+      "mass_size_scale": 0.9366258498141937,
+      "rotor_radius_m": 0.013183534417876133,
+      "body_radius_m": 0.0573041134478355,
+      "body_height_m": 0.0265684505665308,
+      "arm_radius_m": 0.006834604722100278,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.440477947882524,
+      "torque_to_inertia_ratio": 833.0447066667242,
+      "thrust_curve_coeffs": [
+        0.1458576170316091,
+        0.5911071848123106,
+        3.7884596844789
+      ],
+      "torque_to_thrust_ratio_m": 0.012574164213990241,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.035494205056893886,
+      "motor_tau_down_s": 0.2804653460790181
+    },
+    {
+      "variant_id": "teacher_uav_random_0077",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0077.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0077",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.36792386376614145,
+      "mass_kg": 1.5773707155125694,
+      "inertia_diag_kgm2": [
+        0.0032811240718124374,
+        0.0032811240718124374,
+        0.0060110192995603854
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.17210356103790006,
+      "mass_size_scale": 0.8561719134100917,
+      "rotor_radius_m": 0.03105948533088152,
+      "body_radius_m": 0.07580702577762112,
+      "body_height_m": 0.03535783647565482,
+      "arm_radius_m": 0.010873445872437021,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.1012913099331882,
+      "torque_to_inertia_ratio": 889.9539875742826,
+      "thrust_curve_coeffs": [
+        0.3866830571639836,
+        1.5670839685066706,
+        10.043583616338207
+      ],
+      "torque_to_thrust_ratio_m": 0.006227023327048028,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.09526961067515244,
+      "motor_tau_down_s": 0.03980533304820309
+    },
+    {
+      "variant_id": "teacher_uav_random_0078",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0078.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0078",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5454655021949535,
+      "mass_kg": 0.33216526717343303,
+      "inertia_diag_kgm2": [
+        0.00045137008555948445,
+        0.00045137008555948445,
+        0.0008269099967449755
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.0957162762376623,
+      "mass_size_scale": 0.9158798840453587,
+      "rotor_radius_m": 0.04546285885523889,
+      "body_radius_m": 0.02022093537341177,
+      "body_height_m": 0.027035545342953,
+      "arm_radius_m": 0.006344687804798231,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 2.02783171164549,
+      "torque_to_inertia_ratio": 495.4081697549622,
+      "thrust_curve_coeffs": [
+        0.053243296495608924,
+        0.2157754647453625,
+        1.3829245695043688
+      ],
+      "torque_to_thrust_ratio_m": 0.018984388886879314,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.09303791605067209,
+      "motor_tau_down_s": 0.1786210817590932
+    },
+    {
+      "variant_id": "teacher_uav_random_0079",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0079.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0079",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.35685470887112614,
+      "mass_kg": 2.6469860916421846,
+      "inertia_diag_kgm2": [
+        0.011129705844730699,
+        0.011129705844730699,
+        0.020389621107546642
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.176252429335619,
+      "mass_size_scale": 0.9934705938811846,
+      "rotor_radius_m": 0.039219662683484674,
+      "body_radius_m": 0.08328004147950557,
+      "body_height_m": 0.04266457769190277,
+      "arm_radius_m": 0.010571917318578102,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.4967475416685194,
+      "torque_to_inertia_ratio": 508.38341833683137,
+      "thrust_curve_coeffs": [
+        0.7316354582933038,
+        2.9650489625570735,
+        19.003268350933972
+      ],
+      "torque_to_thrust_ratio_m": 0.027320226634307644,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.031447863721202896,
+      "motor_tau_down_s": 0.22978879562641433
+    },
+    {
+      "variant_id": "teacher_uav_random_0080",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0080.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0080",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.4158885371756545,
+      "mass_kg": 1.9563541208073365,
+      "inertia_diag_kgm2": [
+        0.003513617943799564,
+        0.003513617943799564,
+        0.006436948073040801
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.17202317624725855,
+      "mass_size_scale": 0.9203120383525439,
+      "rotor_radius_m": 0.06822951910975741,
+      "body_radius_m": 0.036449150219773976,
+      "body_height_m": 0.04391217733857851,
+      "arm_radius_m": 0.008055845540231601,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.537012934382868,
+      "torque_to_inertia_ratio": 1175.0072795741348,
+      "thrust_curve_coeffs": [
+        0.5469692670593163,
+        2.216664924398282,
+        14.206807015461717
+      ],
+      "torque_to_thrust_ratio_m": 0.04873399508206933,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.04462788148313521,
+      "motor_tau_down_s": 0.18283032368917393
+    },
+    {
+      "variant_id": "teacher_uav_random_0081",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0081.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0081",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.3518184253348897,
+      "mass_kg": 4.6134018481502315,
+      "inertia_diag_kgm2": [
+        0.017106859534631515,
+        0.017106859534631515,
+        0.03133976666744494
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.2489976814653762,
+      "mass_size_scale": 0.8462877099013135,
+      "rotor_radius_m": 0.06511897354153588,
+      "body_radius_m": 0.08896705509770866,
+      "body_height_m": 0.06038863644481189,
+      "arm_radius_m": 0.010484078566721206,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.735840818652981,
+      "torque_to_inertia_ratio": 1102.9794204751856,
+      "thrust_curve_coeffs": [
+        1.7270192932212054,
+        6.998972925159622,
+        44.85705374761394
+      ],
+      "torque_to_thrust_ratio_m": 0.04547540915673606,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.053146092513465554,
+      "motor_tau_down_s": 0.23179662586317684
+    },
+    {
+      "variant_id": "teacher_uav_random_0082",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0082.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0082",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.3751695697625669,
+      "mass_kg": 3.022224266251733,
+      "inertia_diag_kgm2": [
+        0.0056786268909111174,
+        0.0056786268909111174,
+        0.010403244464149168
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.18470210778525056,
+      "mass_size_scale": 0.9908546532717054,
+      "rotor_radius_m": 0.06460996681912028,
+      "body_radius_m": 0.049836007807793195,
+      "body_height_m": 0.055577117025624095,
+      "arm_radius_m": 0.01016235969541357,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.4770427088929985,
+      "torque_to_inertia_ratio": 1185.4663866552796,
+      "thrust_curve_coeffs": [
+        0.8306451260130716,
+        3.3662986685792906,
+        21.574914194076364
+      ],
+      "torque_to_thrust_ratio_m": 0.005045575689340409,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.039853111951069484,
+      "motor_tau_down_s": 0.04177237316451963
+    },
+    {
+      "variant_id": "teacher_uav_random_0083",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0083.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0083",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5399576095195776,
+      "mass_kg": 4.160806908555565,
+      "inertia_diag_kgm2": [
+        0.017616440278441274,
+        0.017616440278441274,
+        0.03227331859010441
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.2296634926753772,
+      "mass_size_scale": 0.8864892308695485,
+      "rotor_radius_m": 0.05755676076662141,
+      "body_radius_m": 0.1058499233821873,
+      "body_height_m": 0.06396069043434863,
+      "arm_radius_m": 0.013983186478109557,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.820129048270632,
+      "torque_to_inertia_ratio": 906.8470629317075,
+      "thrust_curve_coeffs": [
+        1.5853130515909903,
+        6.4246897353950665,
+        41.1764205768502
+      ],
+      "torque_to_thrust_ratio_m": 0.01344445633263195,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.06842140827719462,
+      "motor_tau_down_s": 0.1444473922643881
+    },
+    {
+      "variant_id": "teacher_uav_random_0084",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0084.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0084",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5481695768531427,
+      "mass_kg": 0.14183422755190658,
+      "inertia_diag_kgm2": [
+        8.407961802895826e-05,
+        8.407961802895826e-05,
+        0.00015403386022905155
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.07470838496234396,
+      "mass_size_scale": 0.8836166892702191,
+      "rotor_radius_m": 0.012691621594729212,
+      "body_radius_m": 0.02712614336970664,
+      "body_height_m": 0.02531934225710872,
+      "arm_radius_m": 0.005533864917122258,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 2.094505952458861,
+      "torque_to_inertia_ratio": 915.5146085037258,
+      "thrust_curve_coeffs": [
+        0.023482344455897204,
+        0.09516529068968868,
+        0.6099229994202775
+      ],
+      "torque_to_thrust_ratio_m": 0.01695913392314985,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.049947398312050535,
+      "motor_tau_down_s": 0.14574998326751162
+    },
+    {
+      "variant_id": "teacher_uav_random_0085",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0085.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0085",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.3810666036377094,
+      "mass_kg": 2.2183205972150337,
+      "inertia_diag_kgm2": [
+        0.007410559754864731,
+        0.007410559754864731,
+        0.013576145470912187
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.1897169149435167,
+      "mass_size_scale": 0.8701783865755439,
+      "rotor_radius_m": 0.058929195989309756,
+      "body_radius_m": 0.0728326379781136,
+      "body_height_m": 0.06416534550408332,
+      "arm_radius_m": 0.007383149613387606,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.8118888505076445,
+      "torque_to_inertia_ratio": 947.8049071190343,
+      "thrust_curve_coeffs": [
+        0.8437595595317131,
+        3.419446635996943,
+        21.915544348889497
+      ],
+      "torque_to_thrust_ratio_m": 0.0406181220812859,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.08913191393326916,
+      "motor_tau_down_s": 0.23251423148857184
+    },
+    {
+      "variant_id": "teacher_uav_random_0086",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0086.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0086",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5382714840151617,
+      "mass_kg": 1.8270180240629899,
+      "inertia_diag_kgm2": [
+        0.0056642855078199794,
+        0.0056642855078199794,
+        0.010376971050326202
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.18372244853195388,
+      "mass_size_scale": 0.8422835027554586,
+      "rotor_radius_m": 0.08656972720262249,
+      "body_radius_m": 0.054605047890608896,
+      "body_height_m": 0.0430084241007193,
+      "arm_radius_m": 0.010213306710884162,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.732961146051792,
+      "torque_to_inertia_ratio": 972.7850192924856,
+      "thrust_curve_coeffs": [
+        0.6835252755666327,
+        2.770076116770038,
+        17.753669657480696
+      ],
+      "torque_to_thrust_ratio_m": 0.015273594077614274,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.03109844301160849,
+      "motor_tau_down_s": 0.1728556222097484
+    },
+    {
+      "variant_id": "teacher_uav_random_0087",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0087.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0087",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.36558490480950556,
+      "mass_kg": 1.9532004486012113,
+      "inertia_diag_kgm2": [
+        0.004204986440484644,
+        0.004204986440484644,
+        0.0077035351589678685
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.17985119294320712,
+      "mass_size_scale": 0.8797822406192095,
+      "rotor_radius_m": 0.06453591004041598,
+      "body_radius_m": 0.060036095067743406,
+      "body_height_m": 0.052438397340178064,
+      "arm_radius_m": 0.007642087571839244,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.708178000455023,
+      "torque_to_inertia_ratio": 1074.4349461854429,
+      "thrust_curve_coeffs": [
+        0.5725141117662785,
+        2.3201887687370237,
+        14.87030074508729
+      ],
+      "torque_to_thrust_ratio_m": 0.0173512694860352,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.09614615092475137,
+      "motor_tau_down_s": 0.28015411170866433
+    },
+    {
+      "variant_id": "teacher_uav_random_0088",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0088.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0088",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.40053711747708404,
+      "mass_kg": 0.7689871352565533,
+      "inertia_diag_kgm2": [
+        0.001385956236741203,
+        0.001385956236741203,
+        0.002539071825709884
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.14071104750516764,
+      "mass_size_scale": 0.8241717750298342,
+      "rotor_radius_m": 0.07547075640438608,
+      "body_radius_m": 0.03770557127282305,
+      "body_height_m": 0.04688249884779097,
+      "arm_radius_m": 0.006633233793186599,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.1041269972797885,
+      "torque_to_inertia_ratio": 1111.3287719761327,
+      "thrust_curve_coeffs": [
+        0.24947019870086276,
+        1.0110108052613913,
+        6.479660160993462
+      ],
+      "torque_to_thrust_ratio_m": 0.046759381362822774,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.07443242570483653,
+      "motor_tau_down_s": 0.28390552337020813
+    },
+    {
+      "variant_id": "teacher_uav_random_0089",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0089.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0089",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.475128498186285,
+      "mass_kg": 3.6517155670808794,
+      "inertia_diag_kgm2": [
+        0.03338962749162561,
+        0.03338962749162561,
+        0.061169797564658124
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.207188106442694,
+      "mass_size_scale": 0.9408211423314132,
+      "rotor_radius_m": 0.06457614562280586,
+      "body_radius_m": 0.03634672959108912,
+      "body_height_m": 0.03426054504185561,
+      "arm_radius_m": 0.0063065531532831435,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.207177525360666,
+      "torque_to_inertia_ratio": 330.64734663988463,
+      "thrust_curve_coeffs": [
+        1.21441350525671,
+        4.92157052130351,
+        31.54279288653613
+      ],
+      "torque_to_thrust_ratio_m": 0.03930585844744318,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.057063752267456316,
+      "motor_tau_down_s": 0.23937061579190758
+    },
+    {
+      "variant_id": "teacher_uav_random_0090",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0090.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0090",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.46318387071035616,
+      "mass_kg": 0.5747024965561094,
+      "inertia_diag_kgm2": [
+        0.013970384333423003,
+        0.013970384333423003,
+        0.02559374409883094
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.10433848246868432,
+      "mass_size_scale": 1.0086552516139278,
+      "rotor_radius_m": 0.05505704852859832,
+      "body_radius_m": 0.016468254478207336,
+      "body_height_m": 0.032442416915748964,
+      "arm_radius_m": 0.006427762579858057,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.580513200751847,
+      "torque_to_inertia_ratio": 68.18948314925682,
+      "thrust_curve_coeffs": [
+        0.20808272680806125,
+        0.8432826296958272,
+        5.404675035777802
+      ],
+      "torque_to_thrust_ratio_m": 0.026317621890018992,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.06651849172617344,
+      "motor_tau_down_s": 0.04122828768193831
+    },
+    {
+      "variant_id": "teacher_uav_random_0091",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0091.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0091",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5310534777123789,
+      "mass_kg": 0.45873717140827536,
+      "inertia_diag_kgm2": [
+        0.0002262872695927861,
+        0.0002262872695927861,
+        0.0004145582778939841
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.10477608657954217,
+      "mass_size_scale": 0.9317485225838308,
+      "rotor_radius_m": 0.022400773580515065,
+      "body_radius_m": 0.01995505928518579,
+      "body_height_m": 0.030743497061876766,
+      "arm_radius_m": 0.006057536357283331,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 1.5157262253970394,
+      "torque_to_inertia_ratio": 1116.633781313772,
+      "thrust_curve_coeffs": [
+        0.05496212365595367,
+        0.22274123797412806,
+        1.427568843379639
+      ],
+      "torque_to_thrust_ratio_m": 0.04302778875792677,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.09617083506120193,
+      "motor_tau_down_s": 0.11499627885233704
+    },
+    {
+      "variant_id": "teacher_uav_random_0092",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0092.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0092",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.5028136904888962,
+      "mass_kg": 4.804641103129826,
+      "inertia_diag_kgm2": [
+        0.09005729732929645,
+        0.09005729732929645,
+        0.16498496870727108
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.23995357876637854,
+      "mass_size_scale": 0.890155735758374,
+      "rotor_radius_m": 0.0652523326306953,
+      "body_radius_m": 0.06447726021888532,
+      "body_height_m": 0.04806753829987521,
+      "arm_radius_m": 0.007725354786792467,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.176560019884263,
+      "torque_to_inertia_ratio": 185.4436707174926,
+      "thrust_curve_coeffs": [
+        1.5862019767281013,
+        6.428292221477043,
+        41.19950923764832
+      ],
+      "torque_to_thrust_ratio_m": 0.011028027020230386,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.06366250052580172,
+      "motor_tau_down_s": 0.2033112138762616
+    },
+    {
+      "variant_id": "teacher_uav_random_0093",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0093.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0093",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.46195931758645975,
+      "mass_kg": 0.03883461529994916,
+      "inertia_diag_kgm2": [
+        2.1167627842282598e-05,
+        2.1167627842282598e-05,
+        3.8779094207061723e-05
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.040932306931368276,
+      "mass_size_scale": 1.047240322591435,
+      "rotor_radius_m": 0.00847572784507893,
+      "body_radius_m": 0.012253377116607058,
+      "body_height_m": 0.016752597739623874,
+      "arm_radius_m": 0.004021286054469079,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.383159554143463,
+      "torque_to_inertia_ratio": 1141.6272637922823,
+      "thrust_curve_coeffs": [
+        0.013455043150299299,
+        0.054528332767002426,
+        0.34947704182487915
+      ],
+      "torque_to_thrust_ratio_m": 0.02051142589007761,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.07101183486662774,
+      "motor_tau_down_s": 0.05235574693826542
+    },
+    {
+      "variant_id": "teacher_uav_random_0094",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0094.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0094",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.4671005430474371,
+      "mass_kg": 2.9947009020887347,
+      "inertia_diag_kgm2": [
+        0.02109961405819337,
+        0.02109961405819337,
+        0.03865449295461026
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.2026513184433108,
+      "mass_size_scale": 0.9003429320599666,
+      "rotor_radius_m": 0.040993593398014075,
+      "body_radius_m": 0.049533085528892226,
+      "body_height_m": 0.06654922412538888,
+      "arm_radius_m": 0.014173782022208793,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 2.2056157983891826,
+      "torque_to_inertia_ratio": 220.03017960294977,
+      "thrust_curve_coeffs": [
+        0.5221101364615421,
+        2.1159200267125655,
+        13.561123807566897
+      ],
+      "torque_to_thrust_ratio_m": 0.045507307426610015,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.06869085401816173,
+      "motor_tau_down_s": 0.04042230845083972
+    },
+    {
+      "variant_id": "teacher_uav_random_0095",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0095.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0095",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.41673318134645926,
+      "mass_kg": 1.7036334161910638,
+      "inertia_diag_kgm2": [
+        0.002405903595476712,
+        0.002405903595476712,
+        0.004407615386913337
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.1433142221861609,
+      "mass_size_scale": 1.0548944346069489,
+      "rotor_radius_m": 0.07235941623890571,
+      "body_radius_m": 0.04532650385344275,
+      "body_height_m": 0.026699867425158345,
+      "arm_radius_m": 0.008614345674932572,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 1.6182849454573827,
+      "torque_to_inertia_ratio": 569.5950778472088,
+      "thrust_curve_coeffs": [
+        0.21792645366451407,
+        0.8831756280088203,
+        5.6603528886019845
+      ],
+      "torque_to_thrust_ratio_m": 0.01574245793038645,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.0621069267135739,
+      "motor_tau_down_s": 0.07303522163311618
+    },
+    {
+      "variant_id": "teacher_uav_random_0096",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0096.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0096",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.4524798800975902,
+      "mass_kg": 1.789099301163983,
+      "inertia_diag_kgm2": [
+        0.0068592871385324975,
+        0.0068592871385324975,
+        0.012566214037791536
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.18710238999405435,
+      "mass_size_scale": 0.8213061136398752,
+      "rotor_radius_m": 0.07788155118450493,
+      "body_radius_m": 0.04783655197276896,
+      "body_height_m": 0.05731566942782009,
+      "arm_radius_m": 0.006567681739170888,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.167699446531557,
+      "torque_to_inertia_ratio": 536.1703332122222,
+      "thrust_curve_coeffs": [
+        0.44797855273536163,
+        1.8154920295064658,
+        11.635653461836894
+      ],
+      "torque_to_thrust_ratio_m": 0.020854405244159244,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.06161064470936743,
+      "motor_tau_down_s": 0.255047651544792
+    },
+    {
+      "variant_id": "teacher_uav_random_0097",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0097.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0097",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.3624078612012296,
+      "mass_kg": 4.840787184698404,
+      "inertia_diag_kgm2": [
+        0.2979689787981316,
+        0.2979689787981316,
+        0.5458791691581771
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.24477203142633874,
+      "mass_size_scale": 0.8748154543041831,
+      "rotor_radius_m": 0.036578007735891385,
+      "body_radius_m": 0.05826688742529709,
+      "body_height_m": 0.03986429938726932,
+      "arm_radius_m": 0.013695146219047504,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.515112520962874,
+      "torque_to_inertia_ratio": 62.272933065531845,
+      "thrust_curve_coeffs": [
+        1.727680277662294,
+        7.001651651578771,
+        44.87422194875485
+      ],
+      "torque_to_thrust_ratio_m": 0.04486723316711566,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.04353400053895835,
+      "motor_tau_down_s": 0.14173579837572647
+    },
+    {
+      "variant_id": "teacher_uav_random_0098",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0098.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0098",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.4844635357107861,
+      "mass_kg": 0.37199367272712336,
+      "inertia_diag_kgm2": [
+        0.0030859654473799013,
+        0.0030859654473799013,
+        0.005653488699599979
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.08574569508405237,
+      "mass_size_scale": 1.061709657518538,
+      "rotor_radius_m": 0.038986667751322104,
+      "body_radius_m": 0.017284837776286043,
+      "body_height_m": 0.028469002610883087,
+      "arm_radius_m": 0.006000170223901247,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 2.863302463224915,
+      "torque_to_inertia_ratio": 102.64742516889973,
+      "thrust_curve_coeffs": [
+        0.08419408615291564,
+        0.3412076123039213,
+        2.186830606129677
+      ],
+      "torque_to_thrust_ratio_m": 0.020974113249677285,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.09312889325178765,
+      "motor_tau_down_s": 0.23424627951587448
+    },
+    {
+      "variant_id": "teacher_uav_random_0099",
+      "usd_path": "artifacts/airframes/generated_100/teacher_uav_random_0099.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0099",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.38541737557018296,
+      "mass_kg": 1.2630614379316603,
+      "inertia_diag_kgm2": [
+        0.005516989082029761,
+        0.005516989082029761,
+        0.010107123998278523
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.14297900270524896,
+      "mass_size_scale": 0.9569930943111193,
+      "rotor_radius_m": 0.047185111333900284,
+      "body_radius_m": 0.021728772106573268,
+      "body_height_m": 0.04394706081727192,
+      "arm_radius_m": 0.006763598682226672,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.31317938557068,
+      "torque_to_inertia_ratio": 489.6842658098607,
+      "thrust_curve_coeffs": [
+        0.430626552027661,
+        1.745170763480521,
+        11.184958075034247
+      ],
+      "torque_to_thrust_ratio_m": 0.021092420625192936,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.03863559381539424,
+      "motor_tau_down_s": 0.12471177962244319
+    }
+  ]
+}

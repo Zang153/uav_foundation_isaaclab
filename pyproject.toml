@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uav-foundation-isaaclab"
+version = "0.1.0"
+description = "RAPTOR-aligned UAV teacher/student training stack on Isaac Sim 5.x + Isaac Lab 2.x."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "torch>=2.3",
+]
+
+[project.optional-dependencies]
+usd = [
+  "usd-core>=24.05",
+]
+dev = [
+  "pytest>=8.0",
+]
+
+[project.scripts]
+uav-isaac-generate-airframes = "uav_foundation_isaaclab.cli.generate_airframes:main"
+uav-isaac-train-teacher = "uav_foundation_isaaclab.cli.train_teacher:main"
+uav-isaac-train-student = "uav_foundation_isaaclab.cli.train_student:main"
+uav-isaac-eval-teacher-bench = "uav_foundation_isaaclab.cli.eval_teacher_bench:main"
+uav-isaac-play-teacher-bench = "uav_foundation_isaaclab.cli.play_teacher_bench:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

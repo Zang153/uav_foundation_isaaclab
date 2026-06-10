@@ -1,0 +1,130 @@
+{
+  "prefix": "teacher_uav_random",
+  "seed": 0,
+  "count": 3,
+  "samples": [
+    {
+      "variant_id": "teacher_uav_random_0000",
+      "usd_path": "artifacts/airframes/smoke/teacher_uav_random_0000.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0000",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.40636756887994074,
+      "mass_kg": 3.28251524988042,
+      "inertia_diag_kgm2": [
+        0.017522796936143524,
+        0.017522796936143524,
+        0.03210176398701494
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.21972225687341354,
+      "mass_size_scale": 0.8561853155275749,
+      "rotor_radius_m": 0.058900783468612036,
+      "body_radius_m": 0.06284764512262629,
+      "body_height_m": 0.06246658314547347,
+      "arm_radius_m": 0.009257449974701983,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 4.152840410291059,
+      "torque_to_inertia_ratio": 592.8524668167328,
+      "thrust_curve_coeffs": [
+        1.0775335517013063,
+        4.366846499000031,
+        27.987516198136564
+      ],
+      "torque_to_thrust_ratio_m": 0.031252191775476404,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.09356790196367347,
+      "motor_tau_down_s": 0.16626545107069537
+    },
+    {
+      "variant_id": "teacher_uav_random_0001",
+      "usd_path": "artifacts/airframes/smoke/teacher_uav_random_0001.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0001",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.48679678638308826,
+      "mass_kg": 2.5082048515046016,
+      "inertia_diag_kgm2": [
+        0.005363507638959554,
+        0.005363507638959554,
+        0.009825945994573903
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.18281279998035052,
+      "mass_size_scale": 0.9407783391683253,
+      "rotor_radius_m": 0.03898761483898556,
+      "body_radius_m": 0.10238202370822823,
+      "body_height_m": 0.061589885634659794,
+      "arm_radius_m": 0.011506962289361853,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 3.6642914883636606,
+      "torque_to_inertia_ratio": 1086.512502509916,
+      "thrust_curve_coeffs": [
+        0.7264936537694959,
+        2.9442111231711157,
+        18.869716743960332
+      ],
+      "torque_to_thrust_ratio_m": 0.01895664061936997,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.08108822237820901,
+      "motor_tau_down_s": 0.27268633775135825
+    },
+    {
+      "variant_id": "teacher_uav_random_0002",
+      "usd_path": "artifacts/airframes/smoke/teacher_uav_random_0002.usd",
+      "template_id": "teacher_uav_minimal_random",
+      "model_name": "teacher_uav_random_0002",
+      "body_name": "uav",
+      "timestep": 0.002,
+      "spawn_height_m": 0.49394093728079086,
+      "mass_kg": 0.8590959488715018,
+      "inertia_diag_kgm2": [
+        0.002379468424677357,
+        0.002379468424677357,
+        0.004359186154008919
+      ],
+      "center_of_mass_flu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "arm_length_m": 0.14750613235555987,
+      "mass_size_scale": 0.8157868927288572,
+      "rotor_radius_m": 0.0837107631627582,
+      "body_radius_m": 0.043022489915594916,
+      "body_height_m": 0.03699779044610966,
+      "arm_radius_m": 0.009742836884782606,
+      "motor_offset_z_m": 0.0,
+      "thrust_to_weight_ratio": 1.8524542282392802,
+      "torque_to_inertia_ratio": 342.1710800546729,
+      "thrust_curve_coeffs": [
+        0.12579632810801403,
+        0.5098061718061622,
+        3.2673941011213117
+      ],
+      "torque_to_thrust_ratio_m": 0.041226252215586005,
+      "ctrl_range": [
+        0.0,
+        1.0
+      ],
+      "motor_tau_up_s": 0.06840895126849125,
+      "motor_tau_down_s": 0.033791259044285114
+    }
+  ]
+}
